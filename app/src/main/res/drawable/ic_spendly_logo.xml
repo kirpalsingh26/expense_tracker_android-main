@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+  <!-- Outer Rounded Shield/Card -->
+  <path
+      android:fillColor="#635BFF"
+      android:pathData="M48,8 C68,8 84,20 84,40 C84,65 52,86 48,88 C44,86 12,65 12,40 C12,20 28,8 48,8 Z"/>
+  <!-- Inner S / Currency mark in pure white -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M48,26 C43.5,26 40,29 40,33 C40,41 56,38 56,47 C56,51.5 52.5,54 48,54 C43.2,54 40.5,51.5 39.5,47 L34,47 C35.2,54.5 40.5,58.8 45.5,59.7 L45.5,65 L50.5,65 L50.5,59.8 C55.5,58.9 61.5,54.8 61.5,47 C61.5,38.5 45.5,41.5 45.5,33 C45.5,29.8 48.2,28.2 51.5,28.2 C55.5,28.2 58.2,30.2 59,33.5 L64.2,33.5 C63.5,27.5 58.5,26.2 50.5,26.1 L50.5,21 L45.5,21 L45.5,26.1 Z"/>
+</vector>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="spendly_nav_active_pill">#2E635BFF</color>
+    <color name="spendly_nav_inactive">#94A3B8</color>
+</resources>

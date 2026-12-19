@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Deep Navy Base -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#10111F" />
+        </shape>
+    </item>
+
+    <!-- Subtle Ambient Violet/Indigo Lighting Aura at the Top -->
+    <item android:bottom="450dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#2D8175FF"
+                android:centerColor="#148175FF"
+                android:endColor="#0010111F" />
+        </shape>
+    </item>
+</layer-list>

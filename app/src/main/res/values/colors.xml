@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Liquid Glass Accent Colors -->
+    <color name="spendly_primary">#8175FF</color>
+    <color name="spendly_primary_variant">#7062FA</color>
+    <color name="spendly_secondary">#A78BFA</color>
+    <color name="spendly_accent">#A78BFA</color>
+    <color name="spendly_accent_light">#E0D9FF</color>
+
+    <!-- Liquid Glass Semantic Status Colors -->
+    <color name="spendly_success">#35D6A0</color>
+    <color name="spendly_success_light">#1A35D6A0</color>
+    <color name="spendly_warning">#FFBE69</color>
+    <color name="spendly_warning_light">#1AFFBE69</color>
+    <color name="spendly_error">#FF7795</color>
+    <color name="spendly_error_light">#1AFF7795</color>
+
+    <!-- Light Theme Glass Tokens -->
+    <color name="spendly_bg_light">#F1F2FA</color>
+    <color name="spendly_surface_light">#FDFDFF</color>
+    <color name="spendly_glass_card_light">#F2FFFFFF</color>
+    <color name="spendly_glass_stroke_light">#80FFFFFF</color>
+    <color name="spendly_glass_border_light">#D4D8EC</color>
+    <color name="spendly_glass_icon_light">#148175FF</color>
+    <color name="spendly_glass_input_light">#F4F5FC</color>
+    <color name="spendly_text_primary_light">#202039</color>
+    <color name="spendly_text_secondary_light">#77778E</color>
+    <color name="spendly_divider_light">#E5E7F4</color>
+    <color name="spendly_nav_active_pill">#148175FF</color>
+    <color name="spendly_nav_inactive">#8E8EA8</color>
+
+    <!-- Dark Theme Glass Tokens -->
+    <color name="spendly_bg_dark">#10111F</color>
+    <color name="spendly_surface_dark">#18192E</color>
+    <color name="spendly_glass_card_dark">#1F2038</color>
+    <color name="spendly_glass_stroke_dark">#33FFFFFF</color>
+    <color name="spendly_glass_icon_dark">#1FFFFFFF</color>
+    <color name="spendly_glass_input_dark">#1B1C33</color>
+    <color name="spendly_text_primary_dark">#F5F6FF</color>
+    <color name="spendly_text_secondary_dark">#9496B8</color>
+    <color name="spendly_divider_dark">#282A45</color>
+
+    <!-- Basics -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Glass Gradients & Highlights -->
+    <color name="glass_white_high">#33FFFFFF</color>
+    <color name="glass_white_mid">#1AFFFFFF</color>
+    <color name="glass_white_low">#0DFFFFFF</color>
+    <color name="glass_hero_start">#7062FA</color>
+    <color name="glass_hero_end">#9065F5</color>
+</resources>

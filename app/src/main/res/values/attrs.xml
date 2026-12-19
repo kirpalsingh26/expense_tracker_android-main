@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="spendlyBackgroundColor" format="reference|color" />
+    <attr name="spendlySurfaceColor" format="color" />
+    <attr name="spendlyGlassStrokeColor" format="color" />
+    <attr name="spendlyTextColorPrimary" format="color" />
+    <attr name="spendlyTextColorSecondary" format="color" />
+    <attr name="spendlyDividerColor" format="color" />
+    <attr name="spendlyNavActivePill" format="color" />
+    <attr name="spendlyNavInactiveColor" format="color" />
+    <attr name="spendlyGlassHeroBg" format="reference|color" />
+    <attr name="spendlyGlassIconBg" format="color" />
+    <attr name="spendlyGlassInputBg" format="color" />
+</resources>

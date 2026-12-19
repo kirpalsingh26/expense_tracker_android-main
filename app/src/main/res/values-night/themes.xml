@@ -1,0 +1,36 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Spendly (Dark Liquid Glass Theme) -->
+    <style name="Theme.Spendly" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/spendly_primary</item>
+        <item name="colorPrimaryVariant">@color/spendly_primary_variant</item>
+        <item name="colorSecondary">@color/spendly_secondary</item>
+        <item name="colorError">@color/spendly_error</item>
+
+        <!-- Status & Navigation Bar -->
+        <item name="android:statusBarColor">@color/spendly_bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/spendly_bg_dark</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">@color/spendly_bg_dark</item>
+        <item name="colorSurface">@color/spendly_surface_dark</item>
+
+        <!-- Semantic Custom Glass Attributes -->
+        <item name="spendlyBackgroundColor">@drawable/bg_ambient_mesh_dark</item>
+        <item name="spendlySurfaceColor">@color/spendly_glass_card_dark</item>
+        <item name="spendlyGlassStrokeColor">@color/spendly_glass_stroke_dark</item>
+        <item name="spendlyTextColorPrimary">@color/spendly_text_primary_dark</item>
+        <item name="spendlyTextColorSecondary">@color/spendly_text_secondary_dark</item>
+        <item name="spendlyDividerColor">@color/spendly_divider_dark</item>
+        <item name="spendlyNavActivePill">@color/spendly_nav_active_pill</item>
+        <item name="spendlyNavInactiveColor">@color/spendly_nav_inactive</item>
+        <item name="spendlyGlassHeroBg">@drawable/bg_glass_hero_card</item>
+        <item name="spendlyGlassIconBg">@color/spendly_glass_icon_dark</item>
+        <item name="spendlyGlassInputBg">@color/spendly_glass_input_dark</item>
+    </style>
+
+    <!-- Legacy compatibility alias -->
+    <style name="Theme.AppCompat.Light.NoActionBar" parent="Theme.Spendly" />
+</resources>
